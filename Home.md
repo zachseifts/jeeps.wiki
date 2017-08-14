@@ -1,6 +1,7 @@
-Welcome to the jeeps wiki!
+# 1944 Willys MB
 
-## Current projects
+This jeep is currently being restored.
 
- - 1944 Willys MB
- - [[1960 Willys CJ-3B|1960-CJ-3B]]
+# [[1960 Willys CJ-3B|1960-CJ-3B]]
+
+This is was restored and now is being maintained.
