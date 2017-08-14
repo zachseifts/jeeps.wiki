@@ -1,3 +1,4 @@
+ * [Replace the spark plugs](https://github.com/zachseifts/jeeps/issues/16)
  * [Remove lights mounted on the bumper](https://github.com/zachseifts/jeeps/issues/14)
  * [Replace hex head screws with bolts](https://github.com/zachseifts/jeeps/issues/13)
  * [First oil and filter change](https://github.com/zachseifts/jeeps/issues/2)
