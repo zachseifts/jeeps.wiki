@@ -1,3 +1,7 @@
+# 1944 MB
+
+# 1960 CJ-3B
+
 The brakes seem to be the original 9 inch drums. Initially the boots on the wheel cylinders were dry rotted away, the brake fluid seems okay but it will be flushed. All replacement parts are from Rock Auto. It is running DOT 3 brake fluid from Advanced Auto.
 
 ### Parts
