@@ -1,3 +1,3 @@
 * [CJ-3B](1960-CJ-3B)
   * [Brakes](Brakes#1960-cj-3b)
-  * Front leaf springs
+  * [Front Suspension](Front-suspension#1960-cj-3b)
