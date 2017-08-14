@@ -12,7 +12,3 @@ The brakes seem to be the original 9 inch drums. Initially the boots on the whee
  - [Brake shoe hold down springs](https://www.rockauto.com/en/moreinfo.php?pk=2774776&cc=1420614&jsn=4)
  - [Top return spring](https://www.rockauto.com/en/moreinfo.php?pk=2771742&cc=1420614&jsn=5)
  - [Bottom return spring](https://www.rockauto.com/en/moreinfo.php?pk=2770688&cc=1420614&jsn=6)
-
-### Maintenance
-
- - [Rebuild the brakes (June 2017)](https://github.com/zachseifts/jeeps/issues/4)
