@@ -1,0 +1,6 @@
+ * [Remove lights mounted on the bumper](https://github.com/zachseifts/jeeps/issues/14)
+ * [Replace hex head screws with bolts](https://github.com/zachseifts/jeeps/issues/13)
+ * [First oil and filter change](https://github.com/zachseifts/jeeps/issues/2)
+ * [The CJ won't restart if the engine is warm](https://github.com/zachseifts/jeeps/issues/5)
+ * [Rebuild the brakes](https://github.com/zachseifts/jeeps/issues/4)
+ * [Get the CJ-3B running](https://github.com/zachseifts/jeeps/issues/1)
