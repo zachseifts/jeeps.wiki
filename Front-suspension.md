@@ -18,6 +18,7 @@ The front leaf springs look like they've been broken for a while. They need to b
 
  * Replaced the large shackle bushing with grade 8 washer
  * It's so much easier to replace the shackle if you remove the old one first.
+ * U-bolts were tourqed to 20ft/lbs then 50ft/lbs.
 
 ## Photos
 
