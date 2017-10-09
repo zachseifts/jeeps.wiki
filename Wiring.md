@@ -15,14 +15,23 @@ The wiring needs to be replaced in the CJ-3B
 * [Omix-Ada 17251.01 Ignition Switch ](https://www.amazon.com/gp/product/B000FQ7I2W/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * [E Support Heavy Duty 20A 125V 15A 250V SPST 2 Terminal Pin ON/OFF Rocker Toggle Switch Metal Bat Waterproof Boot Cap Cover Black Pack of 5](https://www.amazon.com/gp/product/B00ZWWZ5BA/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1)
 
-### Headlights
+## Wire gauges
+
+### Headlight harness
 
 * Green: Normal lights (14 gauge)
 * Red: Bright lights (14 gauge)
 * White: Running lights (14 gauge)
 
-### Taillights
+### Taillight harness
 
 * Green: Normal lights (12 gauge)
 * Red: Brake lights (12 gauge)
-* Black: Blinkers (no in use) (12 gauge)
+* Black: Blinkers (not in use) (12 gauge)
+
+### Other harnesses
+
+* Coil: green (12 gauge)
+* Horn: black (14 gauge) (not in use)
+* Fuel pump: (14 gauge)
+
