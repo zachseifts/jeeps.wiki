@@ -36,6 +36,11 @@ The wiring needs to be replaced in the CJ-3B
 * White: Running (16 gauge) **This is labeled incorrectly and controls the lights**
 * White: Lights (16 gauge)
 
+### Brake switch harness
+
+* Red: positive (16 gauge), fused
+* Black: ground (16 gauge)
+
 ### Other harnesses
 
 * Coil: green (12 gauge)
