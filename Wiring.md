@@ -33,7 +33,7 @@ The wiring needs to be replaced in the CJ-3B
 
 * Red: 12 volts (12 gauge)
 * 1-3 Green: First 3 relays
-* White: Running (16 gauge) **This is labeled wrong and controlling the lights**
+* White: Running (16 gauge) **This is labeled incorrectly and controls the lights**
 * White: Lights (16 gauge)
 
 ### Other harnesses
