@@ -5,3 +5,4 @@
   * [Fluids](Fluids#1960-cj-3b)
   * [Interior](Interior#1960-cj-3b)
   * [Wiring](Wiring#1960-cj-3b)
+  * [Stats](Stats)
