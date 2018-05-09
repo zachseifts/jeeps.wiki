@@ -4,7 +4,7 @@
 
 ## Gas
 
-Type: ethanol free 87 octane
+Type: ethanol free 92 octane
 
 ## Oil
 
