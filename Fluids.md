@@ -1,7 +1,3 @@
-# 1944 MB
-
-# 1960 CJ-3B
-
 ## Gas
 
 Type: ethanol free 92 octane
