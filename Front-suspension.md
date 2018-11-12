@@ -1,7 +1,3 @@
-# 1944 MB
-
-# 1960 CJ-3B
-
 The front leaf springs look like they've been broken for a while. They need to be replaced.
 
 ## Parts
