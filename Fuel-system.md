@@ -1,7 +1,3 @@
-# 1944 MB
-
-# 1960 CJ-3B
-
 This fuel system is currently being rebuilt. The tank has been cleaned up and refinished, the metal line has been bypassed with 1/4 inch rubber hose and I'm about to replace the carburetor and fuel pump.
 
 ## Parts
