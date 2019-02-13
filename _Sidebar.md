@@ -5,5 +5,5 @@
   * [Fluids](Fluids)
   * [Interior](Interior)
   * [Wiring](Wiring)
-  * [Stats](Stats)
   * [Tire information](Tire-information)
+  * [Drivetrain](Drivetrain)
