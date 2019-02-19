@@ -26,6 +26,3 @@ W2
 
 ## Notes
 
-
-## Photos
- 
