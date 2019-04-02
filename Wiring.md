@@ -29,8 +29,15 @@ The wiring needs to be replaced in the CJ-3B
 
 * Red: 12 volts (12 gauge)
 * 1-3 Green: First 3 relays
-* White: Running (16 gauge) **This is labeled incorrectly and controls the lights**
-* White: Lights (16 gauge)
+* 1 Green: Coil (16 gauge)
+* 2 Green: Lights (16 gauge)
+* 3 Green: LEDs (16 gauge)
+* White/Black: Blinkers (L&R) (16 gauge)
+
+### Starter harness
+
+* Red: 12 volts
+* Black: Ground
 
 ### Brake switch harness
 
@@ -41,5 +48,3 @@ The wiring needs to be replaced in the CJ-3B
 
 * Coil: green (12 gauge)
 * Horn: black (14 gauge) (not in use)
-* Fuel pump: (14 gauge)
-
