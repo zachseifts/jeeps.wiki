@@ -7,3 +7,4 @@
   * [Wiring](Wiring)
   * [Tire information](Tire-information)
   * [Drivetrain](Drivetrain)
+  * [The new engine](New-engine)
