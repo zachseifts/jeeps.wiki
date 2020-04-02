@@ -10,6 +10,7 @@ I purchased this jeep from the 3rd or 4th owner who drove it up from the coast a
 
 # Timeline
 
+ * September 2019 to April 2020 - The jeep is on the road and driving. I've been working on fixing little things, but it's just about ready to daily drive once the COVID-19 pandemic calms down.
  * September 2019 - New engine is in and it [tried to start](https://www.youtube.com/watch?v=smDbcSFfV5w), finished rewiring the jeep, finished the dash.
  * July 2019 - We [broke the old engine](https://i.imgur.com/QjeHf2S.jpg). [Hello new one](New-engine).
  * May/June 2019 - Installed a new clutch, joined the gears to the engine and reinstalled the engine. Started on wiring the 3B again.
